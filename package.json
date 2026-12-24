@@ -7,7 +7,7 @@
 		"test": "node --test"
 	},
 	"devDependencies": {
-		"@11ty/eleventy": "^3.0.0",
+		"@11ty/eleventy": "^3.2.0",
 		"ajv": "^8.20.0",
 		"js-yaml": "^5.4.2"
 	}
